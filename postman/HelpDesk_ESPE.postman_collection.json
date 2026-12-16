@@ -1,0 +1,265 @@
+{
+  "info": {
+    "name": "HelpDesk ESPEU API REST",
+    "_postman_id": "a7b4c9e2-2026-4d5e-9a11-espehelpdesk",
+    "description": "Colección Postman completa para probar todos los endpoints JSON de HelpDesk ESPEU (Auth, Usuarios, Activos, QR, Tickets, SLA, Dashboard, Acta PDF y códigos HTTP 200/201/400/401/403/404/409).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8000/api" },
+    { "key": "activoId", "value": "" },
+    { "key": "ticketId", "value": "" },
+    { "key": "tecnicoId", "value": "" },
+    { "key": "usuarioId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "0. Sistema",
+      "item": [
+        {
+          "name": "Health Check (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/health" }
+        }
+      ]
+    },
+    {
+      "name": "1. Autenticación",
+      "item": [
+        {
+          "name": "Login Admin/Técnico (200 OK)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@espe.edu.ec\",\n  \"password\": \"AdminEspe2026!\"\n}"
+            },
+            "url": "{{baseUrl}}/auth/login"
+          }
+        },
+        {
+          "name": "Login Usuario Final (200 OK)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"valeria.docente@espe.edu.ec\",\n  \"password\": \"UsuarioEspe2026!\"\n}"
+            },
+            "url": "{{baseUrl}}/auth/login"
+          }
+        },
+        {
+          "name": "Sesión Actual (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/auth/me" }
+        },
+        {
+          "name": "Logout (200 OK)",
+          "request": { "method": "POST", "url": "{{baseUrl}}/auth/logout" }
+        }
+      ]
+    },
+    {
+      "name": "2. Usuarios y Técnicos",
+      "item": [
+        {
+          "name": "Listar Usuarios / Técnicos Activos (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/usuarios?rol=admin_tecnico&activo=true" }
+        },
+        {
+          "name": "Crear Usuario / Técnico (201 Created)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Ing. Luis Herrera\",\n  \"email\": \"luis.tecnico@espe.edu.ec\",\n  \"password\": \"TecnicoEspe2026!\",\n  \"rol\": \"admin_tecnico\",\n  \"departamento\": \"Soporte Técnico TI\"\n}"
+            },
+            "url": "{{baseUrl}}/usuarios"
+          }
+        },
+        {
+          "name": "Actualizar Usuario (200 OK)",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"departamento\": \"Redes y Telecomunicaciones\"\n}"
+            },
+            "url": "{{baseUrl}}/usuarios/{{usuarioId}}"
+          }
+        },
+        {
+          "name": "Activar / Desactivar Usuario (200 OK)",
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"activo\": true\n}" },
+            "url": "{{baseUrl}}/usuarios/{{usuarioId}}/estado"
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Activos y Códigos QR",
+      "item": [
+        {
+          "name": "Listar Activos (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/activos" }
+        },
+        {
+          "name": "Consultar Activo por Código QR (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/activos?codigo=ACT-LAP-001" }
+        },
+        {
+          "name": "Detalle de Activo por ID (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/activos/{{activoId}}" }
+        },
+        {
+          "name": "Crear Activo + Generar QR (201 Created)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Laptop Lenovo ThinkPad T14\",\n  \"categoria\": \"Laptop\",\n  \"marca\": \"Lenovo\",\n  \"modelo\": \"ThinkPad T14\",\n  \"numero_serie\": \"LN-T14-9988\",\n  \"ubicacion\": \"Laboratorio A-201\",\n  \"estado\": \"Operativo\"\n}"
+            },
+            "url": "{{baseUrl}}/activos"
+          }
+        },
+        {
+          "name": "Actualizar Activo (200 OK)",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ubicacion\": \"Laboratorio B-204\",\n  \"estado\": \"En Mantenimiento\"\n}"
+            },
+            "url": "{{baseUrl}}/activos/{{activoId}}"
+          }
+        },
+        {
+          "name": "Descargar QR PNG del Activo (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/activos/{{activoId}}/qr" }
+        },
+        {
+          "name": "Eliminar Activo (200 OK)",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/activos/{{activoId}}" }
+        }
+      ]
+    },
+    {
+      "name": "4. Tickets, SLA y Comentarios",
+      "item": [
+        {
+          "name": "Listar Tickets (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/tickets" }
+        },
+        {
+          "name": "Detalle de Ticket (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/tickets/{{ticketId}}" }
+        },
+        {
+          "name": "Crear Ticket por Código QR (201 Created)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"activo_codigo\": \"ACT-LAP-001\",\n  \"titulo\": \"Falla de pantalla intermitente\",\n  \"prioridad\": \"Alta\",\n  \"descripcion\": \"La pantalla parpadea al mover la bisagra.\"\n}"
+            },
+            "url": "{{baseUrl}}/tickets"
+          }
+        },
+        {
+          "name": "Asignar Técnico (200 OK)",
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"tecnico_id\": \"{{tecnicoId}}\"\n}" },
+            "url": "{{baseUrl}}/tickets/{{ticketId}}/asignar"
+          }
+        },
+        {
+          "name": "Cambiar Estado a En Proceso / Resuelto (200 OK)",
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"estado\": \"En Proceso\"\n}" },
+            "url": "{{baseUrl}}/tickets/{{ticketId}}/estado"
+          }
+        },
+        {
+          "name": "Agregar Comentario (201 Created)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"mensaje\": \"Se reemplazó el cable flex de video y pasó pruebas.\"\n}" },
+            "url": "{{baseUrl}}/tickets/{{ticketId}}/comentarios"
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Dashboard y Reportes PDF",
+      "item": [
+        {
+          "name": "Dashboard - Métricas Aggregation Pipeline (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/dashboard" }
+        },
+        {
+          "name": "Descargar Acta de Cierre PDF (200 OK)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/tickets/{{ticketId}}/pdf" }
+        }
+      ]
+    },
+    {
+      "name": "6. Validación de Errores HTTP (400, 401, 403, 404, 409)",
+      "item": [
+        {
+          "name": "400 Bad Request - Campos Faltantes en Ticket",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"titulo\": \"\"\n}" },
+            "url": "{{baseUrl}}/tickets"
+          }
+        },
+        {
+          "name": "401 Unauthorized - Credenciales Inválidas",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@espe.edu.ec\",\n  \"password\": \"ClaveIncorrecta\"\n}"
+            },
+            "url": "{{baseUrl}}/auth/login"
+          }
+        },
+        {
+          "name": "403 Forbidden - Usuario Final en Dashboard",
+          "request": { "method": "GET", "url": "{{baseUrl}}/dashboard" }
+        },
+        {
+          "name": "404 Not Found - Código QR Inexistente",
+          "request": { "method": "GET", "url": "{{baseUrl}}/activos?codigo=ACT-NO-EXISTE" }
+        },
+        {
+          "name": "409 Conflict - Email Duplicado al Crear Usuario",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Duplicado\",\n  \"email\": \"admin@espe.edu.ec\",\n  \"password\": \"AdminEspe2026!\",\n  \"rol\": \"admin_tecnico\"\n}"
+            },
+            "url": "{{baseUrl}}/usuarios"
+          }
+        }
+      ]
+    }
+  ]
+}
