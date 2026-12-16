@@ -1,0 +1,104 @@
+[
+    {
+        "_id": {
+            "$oid": "6b22ae63fd79bf0f290976a2"
+        },
+        "nombre": "Ing. Carlos Mendoza",
+        "email": "admin@espe.edu.ec",
+        "password_hash": "$2y$10$GOpvq4EvDOrHAqTUZYyGc.iQ.kDDKgWzYcJjc4FPHu9dLe.0i50ey",
+        "rol": "admin_tecnico",
+        "departamento": "Soporte Técnico TI",
+        "activo": true,
+        "creado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae63fd79bf0f290976a3"
+        },
+        "nombre": "Tnlga. Sofía Paredes",
+        "email": "sofia.tecnico@espe.edu.ec",
+        "password_hash": "$2y$10$MsZjgOFePe8iXcWycWQ98u0ijUTuywF9NTisQ0VXTZLQS9PhhdeFK",
+        "rol": "admin_tecnico",
+        "departamento": "Infraestructura y Redes",
+        "activo": true,
+        "creado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae63fd79bf0f290976a4"
+        },
+        "nombre": "Ing. Diego Villavicencio",
+        "email": "diego.tecnico@espe.edu.ec",
+        "password_hash": "$2y$10$lUvptnupD4/s/WRgCIa0duBaBHPel0rMr5453e3HiXx3Q//kp/SfG",
+        "rol": "admin_tecnico",
+        "departamento": "Mantenimiento Hardware",
+        "activo": true,
+        "creado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae63fd79bf0f290976a5"
+        },
+        "nombre": "Dra. Valeria Morales",
+        "email": "valeria.docente@espe.edu.ec",
+        "password_hash": "$2y$10$zK8tQOEq3MjC9edqYalaqOGexvnKKp2qS4g6C5VHlxZx0CA9qPvcO",
+        "rol": "usuario_final",
+        "departamento": "Ciencias de la Computación",
+        "activo": true,
+        "creado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae63fd79bf0f290976a6"
+        },
+        "nombre": "Lic. Andrés Quintero",
+        "email": "andres.usuario@espe.edu.ec",
+        "password_hash": "$2y$10$AyHqxBCLq70IbYHolQgiAO1FilzaHkSqsVjJ9uwQIixBRzdE0YklO",
+        "rol": "usuario_final",
+        "departamento": "Secretaría Académica",
+        "activo": true,
+        "creado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae63fd79bf0f290976a7"
+        },
+        "nombre": "Est. Camila Zambrano",
+        "email": "camila.lab@espe.edu.ec",
+        "password_hash": "$2y$10$wLzhPXFD/HjqN4ooVB7xTeSKmzi4WJdfiK9G6IgXy0rW8YSDBQseO",
+        "rol": "usuario_final",
+        "departamento": "Laboratorio B-204",
+        "activo": true,
+        "creado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:39Z"
+        }
+    }
+]

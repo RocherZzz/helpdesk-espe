@@ -1,0 +1,1662 @@
+[
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976b4"
+        },
+        "codigo": "TCK-2026-0001",
+        "titulo": "Switch principal sin enlace en VLAN 20",
+        "descripcion": "Los puertos 12 al 24 no entregan direccionamiento IP en el laboratorio.",
+        "prioridad": "Crítica",
+        "estado": "Resuelto",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976af"
+            },
+            "codigo": "ACT-SWT-001",
+            "nombre": "Switch Cisco Catalyst 2960-X",
+            "categoria": "Switch",
+            "ubicacion": "Rack Principal Bloque B"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a5"
+            },
+            "nombre": "Dra. Valeria Morales",
+            "email": "valeria.docente@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a3"
+            },
+            "nombre": "Tnlga. Sofía Paredes",
+            "email": "sofia.tecnico@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 2,
+            "fecha_limite": {
+                "$date": "2026-11-28T17:29:40Z"
+            },
+            "fecha_resolucion": {
+                "$date": "2026-11-28T16:59:40Z"
+            },
+            "cumplido": true
+        },
+        "comentarios": [
+            {
+                "id": "2ff1d463859301f2",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "autor_nombre": "Tnlga. Sofía Paredes",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-11-28T15:54:40Z"
+                }
+            },
+            {
+                "id": "ff44f35dd22d3ec8",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "autor_nombre": "Tnlga. Sofía Paredes",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Incidencia solventada y pruebas de funcionamiento completadas.",
+                "fecha": {
+                    "$date": "2026-11-28T16:59:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-11-28T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a5"
+                },
+                "usuario_nombre": "Dra. Valeria Morales",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Crítica (SLA 2h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-11-28T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Tnlga. Sofía Paredes."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-11-28T16:59:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "usuario_nombre": "Tnlga. Sofía Paredes",
+                "accion": "Cambio de estado",
+                "detalle": "Estado cambiado a 'Resuelto'."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-11-28T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-11-28T16:59:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976b5"
+        },
+        "codigo": "TCK-2026-0002",
+        "titulo": "Proyector de Aula Magna no enciende",
+        "descripcion": "Al presionar encendido parpadea el LED rojo de lámpara.",
+        "prioridad": "Alta",
+        "estado": "Cerrado",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976ad"
+            },
+            "codigo": "ACT-PRO-001",
+            "nombre": "Proyector Epson PowerLite X49",
+            "categoria": "Proyector",
+            "ubicacion": "Aula Magna C-301"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a5"
+            },
+            "nombre": "Dra. Valeria Morales",
+            "email": "valeria.docente@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a4"
+            },
+            "nombre": "Ing. Diego Villavicencio",
+            "email": "diego.tecnico@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 4,
+            "fecha_limite": {
+                "$date": "2026-11-29T19:29:40Z"
+            },
+            "fecha_resolucion": {
+                "$date": "2026-11-29T18:41:40Z"
+            },
+            "cumplido": true
+        },
+        "comentarios": [
+            {
+                "id": "143c961db7782bb0",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "autor_nombre": "Ing. Diego Villavicencio",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-11-29T15:54:40Z"
+                }
+            },
+            {
+                "id": "d7b351370232a741",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "autor_nombre": "Ing. Diego Villavicencio",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Incidencia solventada y pruebas de funcionamiento completadas.",
+                "fecha": {
+                    "$date": "2026-11-29T18:41:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-11-29T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a5"
+                },
+                "usuario_nombre": "Dra. Valeria Morales",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Alta (SLA 4h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-11-29T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Ing. Diego Villavicencio."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-11-29T18:41:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "usuario_nombre": "Ing. Diego Villavicencio",
+                "accion": "Cambio de estado",
+                "detalle": "Estado cambiado a 'Cerrado'."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-11-29T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-11-29T18:41:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976b6"
+        },
+        "codigo": "TCK-2026-0003",
+        "titulo": "Impresora atasca papel constantemente",
+        "descripcion": "Cada vez que se imprime a doble cara se traba en el rodillo posterior.",
+        "prioridad": "Media",
+        "estado": "Cerrado",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976ab"
+            },
+            "codigo": "ACT-IMP-001",
+            "nombre": "Impresora Epson EcoTank L6270",
+            "categoria": "Impresora",
+            "ubicacion": "Secretaría Académica"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a6"
+            },
+            "nombre": "Lic. Andrés Quintero",
+            "email": "andres.usuario@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a4"
+            },
+            "nombre": "Ing. Diego Villavicencio",
+            "email": "diego.tecnico@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 12,
+            "fecha_limite": {
+                "$date": "2026-12-01T03:29:40Z"
+            },
+            "fecha_resolucion": {
+                "$date": "2026-12-01T05:59:40Z"
+            },
+            "cumplido": false
+        },
+        "comentarios": [
+            {
+                "id": "228604550c331033",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "autor_nombre": "Ing. Diego Villavicencio",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-11-30T15:54:40Z"
+                }
+            },
+            {
+                "id": "a0312141d6baaf8e",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "autor_nombre": "Ing. Diego Villavicencio",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Incidencia solventada y pruebas de funcionamiento completadas.",
+                "fecha": {
+                    "$date": "2026-12-01T05:59:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-11-30T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a6"
+                },
+                "usuario_nombre": "Lic. Andrés Quintero",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Media (SLA 12h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-11-30T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Ing. Diego Villavicencio."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-01T05:59:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "usuario_nombre": "Ing. Diego Villavicencio",
+                "accion": "Cambio de estado",
+                "detalle": "Estado cambiado a 'Cerrado'."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-11-30T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-01T05:59:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976b7"
+        },
+        "codigo": "TCK-2026-0004",
+        "titulo": "Laptop no reconoce red Wi-Fi institucional",
+        "descripcion": "El adaptador inalámbrico desaparece tras suspender el equipo.",
+        "prioridad": "Media",
+        "estado": "Resuelto",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976a8"
+            },
+            "codigo": "ACT-LAP-001",
+            "nombre": "Laptop Dell Latitude 5430",
+            "categoria": "Laptop",
+            "ubicacion": "Laboratorio B-204"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a7"
+            },
+            "nombre": "Est. Camila Zambrano",
+            "email": "camila.lab@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a2"
+            },
+            "nombre": "Ing. Carlos Mendoza",
+            "email": "admin@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 12,
+            "fecha_limite": {
+                "$date": "2026-12-03T03:29:40Z"
+            },
+            "fecha_resolucion": {
+                "$date": "2026-12-02T21:29:40Z"
+            },
+            "cumplido": true
+        },
+        "comentarios": [
+            {
+                "id": "eb831f1fc0bdb8ae",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "autor_nombre": "Ing. Carlos Mendoza",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-02T15:54:40Z"
+                }
+            },
+            {
+                "id": "234a05d276aa1ead",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "autor_nombre": "Ing. Carlos Mendoza",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Incidencia solventada y pruebas de funcionamiento completadas.",
+                "fecha": {
+                    "$date": "2026-12-02T21:29:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-02T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a7"
+                },
+                "usuario_nombre": "Est. Camila Zambrano",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Media (SLA 12h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-02T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Ing. Carlos Mendoza."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-02T21:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Cambio de estado",
+                "detalle": "Estado cambiado a 'Resuelto'."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-02T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-02T21:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976b8"
+        },
+        "codigo": "TCK-2026-0005",
+        "titulo": "UPS emite alarma sonora continua",
+        "descripcion": "Indica sobrecarga o batería degradada en el rack del centro de datos.",
+        "prioridad": "Crítica",
+        "estado": "Cerrado",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976b1"
+            },
+            "codigo": "ACT-OTR-001",
+            "nombre": "UPS APC Smart-UPS 1500VA",
+            "categoria": "Otro",
+            "ubicacion": "Centro de Datos"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a5"
+            },
+            "nombre": "Dra. Valeria Morales",
+            "email": "valeria.docente@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a3"
+            },
+            "nombre": "Tnlga. Sofía Paredes",
+            "email": "sofia.tecnico@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 2,
+            "fecha_limite": {
+                "$date": "2026-12-04T17:29:40Z"
+            },
+            "fecha_resolucion": {
+                "$date": "2026-12-04T18:35:40Z"
+            },
+            "cumplido": false
+        },
+        "comentarios": [
+            {
+                "id": "d9f52257eafa9beb",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "autor_nombre": "Tnlga. Sofía Paredes",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-04T15:54:40Z"
+                }
+            },
+            {
+                "id": "fe23ceadc54cacc8",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "autor_nombre": "Tnlga. Sofía Paredes",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Incidencia solventada y pruebas de funcionamiento completadas.",
+                "fecha": {
+                    "$date": "2026-12-04T18:35:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-04T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a5"
+                },
+                "usuario_nombre": "Dra. Valeria Morales",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Crítica (SLA 2h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-04T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Tnlga. Sofía Paredes."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-04T18:35:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "usuario_nombre": "Tnlga. Sofía Paredes",
+                "accion": "Cambio de estado",
+                "detalle": "Estado cambiado a 'Cerrado'."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-04T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-04T18:35:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976b9"
+        },
+        "codigo": "TCK-2026-0006",
+        "titulo": "Actualización de BIOS y controladores",
+        "descripcion": "Solicito actualización preventiva antes del inicio de exámenes.",
+        "prioridad": "Baja",
+        "estado": "Cerrado",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976a9"
+            },
+            "codigo": "ACT-LAP-002",
+            "nombre": "Laptop HP ProBook 450 G9",
+            "categoria": "Laptop",
+            "ubicacion": "Sala de Docentes A-102"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a6"
+            },
+            "nombre": "Lic. Andrés Quintero",
+            "email": "andres.usuario@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a2"
+            },
+            "nombre": "Ing. Carlos Mendoza",
+            "email": "admin@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 24,
+            "fecha_limite": {
+                "$date": "2026-12-06T15:29:40Z"
+            },
+            "fecha_resolucion": {
+                "$date": "2026-12-06T01:29:40Z"
+            },
+            "cumplido": true
+        },
+        "comentarios": [
+            {
+                "id": "ac801963ceac4f76",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "autor_nombre": "Ing. Carlos Mendoza",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-05T15:54:40Z"
+                }
+            },
+            {
+                "id": "882804ea004d2c56",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "autor_nombre": "Ing. Carlos Mendoza",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Incidencia solventada y pruebas de funcionamiento completadas.",
+                "fecha": {
+                    "$date": "2026-12-06T01:29:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-05T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a6"
+                },
+                "usuario_nombre": "Lic. Andrés Quintero",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Baja (SLA 24h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-05T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Ing. Carlos Mendoza."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-06T01:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Cambio de estado",
+                "detalle": "Estado cambiado a 'Cerrado'."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-05T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-06T01:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976ba"
+        },
+        "codigo": "TCK-2026-0007",
+        "titulo": "Access Point sin cobertura en sala de lectura",
+        "descripcion": "Usuarios pierden conexión cada 10 minutos en Biblioteca Central.",
+        "prioridad": "Alta",
+        "estado": "Resuelto",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976b2"
+            },
+            "codigo": "ACT-OTR-002",
+            "nombre": "Access Point Ubiquiti UniFi U6",
+            "categoria": "Otro",
+            "ubicacion": "Biblioteca Central"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a7"
+            },
+            "nombre": "Est. Camila Zambrano",
+            "email": "camila.lab@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a3"
+            },
+            "nombre": "Tnlga. Sofía Paredes",
+            "email": "sofia.tecnico@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 4,
+            "fecha_limite": {
+                "$date": "2026-12-07T19:29:40Z"
+            },
+            "fecha_resolucion": {
+                "$date": "2026-12-07T18:59:40Z"
+            },
+            "cumplido": true
+        },
+        "comentarios": [
+            {
+                "id": "d18ef5bcb496fe82",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "autor_nombre": "Tnlga. Sofía Paredes",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-07T15:54:40Z"
+                }
+            },
+            {
+                "id": "0c9ded0f38c349a9",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "autor_nombre": "Tnlga. Sofía Paredes",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Incidencia solventada y pruebas de funcionamiento completadas.",
+                "fecha": {
+                    "$date": "2026-12-07T18:59:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-07T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a7"
+                },
+                "usuario_nombre": "Est. Camila Zambrano",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Alta (SLA 4h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-07T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Tnlga. Sofía Paredes."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-07T18:59:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "usuario_nombre": "Tnlga. Sofía Paredes",
+                "accion": "Cambio de estado",
+                "detalle": "Estado cambiado a 'Resuelto'."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-07T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-07T18:59:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976bb"
+        },
+        "codigo": "TCK-2026-0008",
+        "titulo": "Teclado de laptop con teclas trabadas",
+        "descripcion": "Las teclas Enter y Backspace no responden adecuadamente.",
+        "prioridad": "Baja",
+        "estado": "Resuelto",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976aa"
+            },
+            "codigo": "ACT-LAP-003",
+            "nombre": "Laptop Lenovo ThinkPad E14",
+            "categoria": "Laptop",
+            "ubicacion": "Secretaría Académica"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a6"
+            },
+            "nombre": "Lic. Andrés Quintero",
+            "email": "andres.usuario@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a4"
+            },
+            "nombre": "Ing. Diego Villavicencio",
+            "email": "diego.tecnico@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 24,
+            "fecha_limite": {
+                "$date": "2026-12-09T15:29:40Z"
+            },
+            "fecha_resolucion": {
+                "$date": "2026-12-09T19:29:40Z"
+            },
+            "cumplido": false
+        },
+        "comentarios": [
+            {
+                "id": "c96239aa0f65f573",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "autor_nombre": "Ing. Diego Villavicencio",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-08T15:54:40Z"
+                }
+            },
+            {
+                "id": "35491cff3fcbbd43",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "autor_nombre": "Ing. Diego Villavicencio",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Incidencia solventada y pruebas de funcionamiento completadas.",
+                "fecha": {
+                    "$date": "2026-12-09T19:29:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-08T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a6"
+                },
+                "usuario_nombre": "Lic. Andrés Quintero",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Baja (SLA 24h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-08T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Ing. Diego Villavicencio."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-09T19:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "usuario_nombre": "Ing. Diego Villavicencio",
+                "accion": "Cambio de estado",
+                "detalle": "Estado cambiado a 'Resuelto'."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-08T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-09T19:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976bc"
+        },
+        "codigo": "TCK-2026-0009",
+        "titulo": "Error de tóner en impresora LaserJet",
+        "descripcion": "Muestra mensaje de cartucho no reconocido después del reemplazo.",
+        "prioridad": "Media",
+        "estado": "Resuelto",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976ac"
+            },
+            "codigo": "ACT-IMP-002",
+            "nombre": "Impresora HP LaserJet Pro M404dn",
+            "categoria": "Impresora",
+            "ubicacion": "Dirección de Carrera"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a6"
+            },
+            "nombre": "Lic. Andrés Quintero",
+            "email": "andres.usuario@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a4"
+            },
+            "nombre": "Ing. Diego Villavicencio",
+            "email": "diego.tecnico@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 12,
+            "fecha_limite": {
+                "$date": "2026-12-10T03:29:40Z"
+            },
+            "fecha_resolucion": {
+                "$date": "2026-12-09T23:29:40Z"
+            },
+            "cumplido": true
+        },
+        "comentarios": [
+            {
+                "id": "6f5d1a1a099ecc56",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "autor_nombre": "Ing. Diego Villavicencio",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-09T15:54:40Z"
+                }
+            },
+            {
+                "id": "426ebbb5153f204d",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "autor_nombre": "Ing. Diego Villavicencio",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Incidencia solventada y pruebas de funcionamiento completadas.",
+                "fecha": {
+                    "$date": "2026-12-09T23:29:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-09T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a6"
+                },
+                "usuario_nombre": "Lic. Andrés Quintero",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Media (SLA 12h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-09T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Ing. Diego Villavicencio."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-09T23:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "usuario_nombre": "Ing. Diego Villavicencio",
+                "accion": "Cambio de estado",
+                "detalle": "Estado cambiado a 'Resuelto'."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-09T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-09T23:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976bd"
+        },
+        "codigo": "TCK-2026-0010",
+        "titulo": "Puerto Gigabit intermitente en Switch Aruba",
+        "descripcion": "Caídas de paquetes hacia el laboratorio B-208.",
+        "prioridad": "Alta",
+        "estado": "Cerrado",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976b0"
+            },
+            "codigo": "ACT-SWT-002",
+            "nombre": "Switch Aruba Instant On 1930",
+            "categoria": "Switch",
+            "ubicacion": "Rack Bloque A Piso 2"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a7"
+            },
+            "nombre": "Est. Camila Zambrano",
+            "email": "camila.lab@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a3"
+            },
+            "nombre": "Tnlga. Sofía Paredes",
+            "email": "sofia.tecnico@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 4,
+            "fecha_limite": {
+                "$date": "2026-12-10T19:29:40Z"
+            },
+            "fecha_resolucion": {
+                "$date": "2026-12-10T17:59:40Z"
+            },
+            "cumplido": true
+        },
+        "comentarios": [
+            {
+                "id": "7f0f3e86cf66d8a2",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "autor_nombre": "Tnlga. Sofía Paredes",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-10T15:54:40Z"
+                }
+            },
+            {
+                "id": "3c87a0f213cfc217",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "autor_nombre": "Tnlga. Sofía Paredes",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Incidencia solventada y pruebas de funcionamiento completadas.",
+                "fecha": {
+                    "$date": "2026-12-10T17:59:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-10T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a7"
+                },
+                "usuario_nombre": "Est. Camila Zambrano",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Alta (SLA 4h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-10T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Tnlga. Sofía Paredes."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-10T17:59:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a3"
+                },
+                "usuario_nombre": "Tnlga. Sofía Paredes",
+                "accion": "Cambio de estado",
+                "detalle": "Estado cambiado a 'Cerrado'."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-10T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-10T17:59:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976be"
+        },
+        "codigo": "TCK-2026-0011",
+        "titulo": "Proyector con imagen amarillenta",
+        "descripcion": "El cable HDMI o el chip DLP presenta distorsión de color.",
+        "prioridad": "Media",
+        "estado": "En Proceso",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976ae"
+            },
+            "codigo": "ACT-PRO-002",
+            "nombre": "Proyector BenQ MH560",
+            "categoria": "Proyector",
+            "ubicacion": "Aula B-105"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a5"
+            },
+            "nombre": "Dra. Valeria Morales",
+            "email": "valeria.docente@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a4"
+            },
+            "nombre": "Ing. Diego Villavicencio",
+            "email": "diego.tecnico@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 12,
+            "fecha_limite": {
+                "$date": "2026-12-13T03:29:40Z"
+            },
+            "fecha_resolucion": null,
+            "cumplido": null
+        },
+        "comentarios": [
+            {
+                "id": "96e78ee8f884d864",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "autor_nombre": "Ing. Diego Villavicencio",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-12T15:54:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-12T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a5"
+                },
+                "usuario_nombre": "Dra. Valeria Morales",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Media (SLA 12h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-12T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Ing. Diego Villavicencio."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-12T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-12T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976bf"
+        },
+        "codigo": "TCK-2026-0012",
+        "titulo": "Pantalla azul al abrir simulador de redes",
+        "descripcion": "Ocurre BSOD MEMORY_MANAGEMENT en sesiones de práctica.",
+        "prioridad": "Alta",
+        "estado": "En Proceso",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976b3"
+            },
+            "codigo": "ACT-LAP-004",
+            "nombre": "Laptop Asus VivoBook 15",
+            "categoria": "Laptop",
+            "ubicacion": "Laboratorio Redes B-208"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a7"
+            },
+            "nombre": "Est. Camila Zambrano",
+            "email": "camila.lab@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a2"
+            },
+            "nombre": "Ing. Carlos Mendoza",
+            "email": "admin@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 4,
+            "fecha_limite": {
+                "$date": "2026-12-13T19:29:40Z"
+            },
+            "fecha_resolucion": null,
+            "cumplido": null
+        },
+        "comentarios": [
+            {
+                "id": "8e08e30a7695920a",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "autor_nombre": "Ing. Carlos Mendoza",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-13T15:54:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-13T15:29:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a7"
+                },
+                "usuario_nombre": "Est. Camila Zambrano",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Alta (SLA 4h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-13T15:44:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Ing. Carlos Mendoza."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-13T15:29:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-13T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976c0"
+        },
+        "codigo": "TCK-2026-0013",
+        "titulo": "Batería de laptop no carga del 0%",
+        "descripcion": "Solo funciona conectada al cargador original.",
+        "prioridad": "Media",
+        "estado": "En Proceso",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976aa"
+            },
+            "codigo": "ACT-LAP-003",
+            "nombre": "Laptop Lenovo ThinkPad E14",
+            "categoria": "Laptop",
+            "ubicacion": "Secretaría Académica"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a6"
+            },
+            "nombre": "Lic. Andrés Quintero",
+            "email": "andres.usuario@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a4"
+            },
+            "nombre": "Ing. Diego Villavicencio",
+            "email": "diego.tecnico@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 12,
+            "fecha_limite": {
+                "$date": "2026-12-16T17:24:52Z"
+            },
+            "fecha_resolucion": null,
+            "cumplido": null
+        },
+        "comentarios": [
+            {
+                "id": "041a3f08bc4a935a",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a4"
+                },
+                "autor_nombre": "Ing. Diego Villavicencio",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-16T05:49:52Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-16T05:24:52Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a6"
+                },
+                "usuario_nombre": "Lic. Andrés Quintero",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Media (SLA 12h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-16T05:39:52Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Ing. Diego Villavicencio."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-16T05:24:52Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-16T05:24:52Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976c1"
+        },
+        "codigo": "TCK-2026-0014",
+        "titulo": "Solicitud de instalación de software estadístico",
+        "descripcion": "Requiero RStudio y Python configurados para clase de mañana.",
+        "prioridad": "Baja",
+        "estado": "En Proceso",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976a8"
+            },
+            "codigo": "ACT-LAP-001",
+            "nombre": "Laptop Dell Latitude 5430",
+            "categoria": "Laptop",
+            "ubicacion": "Laboratorio B-204"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a5"
+            },
+            "nombre": "Dra. Valeria Morales",
+            "email": "valeria.docente@espe.edu.ec"
+        },
+        "tecnico_asignado": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a2"
+            },
+            "nombre": "Ing. Carlos Mendoza",
+            "email": "admin@espe.edu.ec"
+        },
+        "sla": {
+            "horas_limite": 24,
+            "fecha_limite": {
+                "$date": "2026-12-17T13:05:40Z"
+            },
+            "fecha_resolucion": null,
+            "cumplido": null
+        },
+        "comentarios": [
+            {
+                "id": "c9232d625153f213",
+                "autor_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "autor_nombre": "Ing. Carlos Mendoza",
+                "autor_rol": "admin_tecnico",
+                "mensaje": "Se inicia revisión técnica del equipo en sitio.",
+                "fecha": {
+                    "$date": "2026-12-16T13:30:40Z"
+                }
+            }
+        ],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-16T13:05:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a5"
+                },
+                "usuario_nombre": "Dra. Valeria Morales",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Baja (SLA 24h)."
+            },
+            {
+                "fecha": {
+                    "$date": "2026-12-16T13:20:40Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a2"
+                },
+                "usuario_nombre": "Ing. Carlos Mendoza",
+                "accion": "Asignación de técnico",
+                "detalle": "Asignado a Ing. Carlos Mendoza."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-16T13:05:40Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-16T13:05:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976c2"
+        },
+        "codigo": "TCK-2026-0015",
+        "titulo": "Pérdida de conectividad total en Bloque B",
+        "descripcion": "El enlace troncal del switch muestra luz ámbar intermitente.",
+        "prioridad": "Crítica",
+        "estado": "Abierto",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976af"
+            },
+            "codigo": "ACT-SWT-001",
+            "nombre": "Switch Cisco Catalyst 2960-X",
+            "categoria": "Switch",
+            "ubicacion": "Rack Principal Bloque B"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a7"
+            },
+            "nombre": "Est. Camila Zambrano",
+            "email": "camila.lab@espe.edu.ec"
+        },
+        "tecnico_asignado": null,
+        "sla": {
+            "horas_limite": 2,
+            "fecha_limite": {
+                "$date": "2026-12-16T14:36:52Z"
+            },
+            "fecha_resolucion": null,
+            "cumplido": null
+        },
+        "comentarios": [],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-16T12:36:52Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a7"
+                },
+                "usuario_nombre": "Est. Camila Zambrano",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Crítica (SLA 2h)."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-16T12:36:52Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-16T12:36:52Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976c3"
+        },
+        "codigo": "TCK-2026-0016",
+        "titulo": "Impresora sin conexión en red de Secretaría",
+        "descripcion": "No responde al ping en su IP estática asignada.",
+        "prioridad": "Alta",
+        "estado": "Abierto",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976ab"
+            },
+            "codigo": "ACT-IMP-001",
+            "nombre": "Impresora Epson EcoTank L6270",
+            "categoria": "Impresora",
+            "ubicacion": "Secretaría Académica"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a6"
+            },
+            "nombre": "Lic. Andrés Quintero",
+            "email": "andres.usuario@espe.edu.ec"
+        },
+        "tecnico_asignado": null,
+        "sla": {
+            "horas_limite": 4,
+            "fecha_limite": {
+                "$date": "2026-12-16T16:08:04Z"
+            },
+            "fecha_resolucion": null,
+            "cumplido": null
+        },
+        "comentarios": [],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-16T12:08:04Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a6"
+                },
+                "usuario_nombre": "Lic. Andrés Quintero",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Alta (SLA 4h)."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-16T12:08:04Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-16T12:08:04Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976c4"
+        },
+        "codigo": "TCK-2026-0017",
+        "titulo": "Configuración de proyector inalámbrico",
+        "descripcion": "Necesito conectar tablet institucional por Wi-Fi Direct.",
+        "prioridad": "Baja",
+        "estado": "Abierto",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976ad"
+            },
+            "codigo": "ACT-PRO-001",
+            "nombre": "Proyector Epson PowerLite X49",
+            "categoria": "Proyector",
+            "ubicacion": "Aula Magna C-301"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a5"
+            },
+            "nombre": "Dra. Valeria Morales",
+            "email": "valeria.docente@espe.edu.ec"
+        },
+        "tecnico_asignado": null,
+        "sla": {
+            "horas_limite": 24,
+            "fecha_limite": {
+                "$date": "2026-12-17T15:00:52Z"
+            },
+            "fecha_resolucion": null,
+            "cumplido": null
+        },
+        "comentarios": [],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-16T15:00:52Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a5"
+                },
+                "usuario_nombre": "Dra. Valeria Morales",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Baja (SLA 24h)."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-16T15:00:52Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-16T15:00:52Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976c5"
+        },
+        "codigo": "TCK-2026-0018",
+        "titulo": "Ventilador de laptop hace ruido excesivo",
+        "descripcion": "Posible acumulación de polvo o falla en el cooler.",
+        "prioridad": "Media",
+        "estado": "Abierto",
+        "activo": {
+            "activo_id": {
+                "$oid": "6b22ae64fd79bf0f290976b3"
+            },
+            "codigo": "ACT-LAP-004",
+            "nombre": "Laptop Asus VivoBook 15",
+            "categoria": "Laptop",
+            "ubicacion": "Laboratorio Redes B-208"
+        },
+        "solicitante": {
+            "usuario_id": {
+                "$oid": "6b22ae63fd79bf0f290976a7"
+            },
+            "nombre": "Est. Camila Zambrano",
+            "email": "camila.lab@espe.edu.ec"
+        },
+        "tecnico_asignado": null,
+        "sla": {
+            "horas_limite": 12,
+            "fecha_limite": {
+                "$date": "2026-12-17T03:15:16Z"
+            },
+            "fecha_resolucion": null,
+            "cumplido": null
+        },
+        "comentarios": [],
+        "historial": [
+            {
+                "fecha": {
+                    "$date": "2026-12-16T15:15:16Z"
+                },
+                "usuario_id": {
+                    "$oid": "6b22ae63fd79bf0f290976a7"
+                },
+                "usuario_nombre": "Est. Camila Zambrano",
+                "accion": "Ticket creado",
+                "detalle": "Incidencia registrada con prioridad Media (SLA 12h)."
+            }
+        ],
+        "fecha_creacion": {
+            "$date": "2026-12-16T15:15:16Z"
+        },
+        "fecha_actualizacion": {
+            "$date": "2026-12-16T15:15:16Z"
+        }
+    }
+]
