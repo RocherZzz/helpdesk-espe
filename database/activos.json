@@ -1,0 +1,242 @@
+[
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976a8"
+        },
+        "codigo": "ACT-LAP-001",
+        "nombre": "Laptop Dell Latitude 5430",
+        "categoria": "Laptop",
+        "marca": "Dell",
+        "modelo": "Latitude 5430",
+        "numero_serie": "DL-5430-9901",
+        "ubicacion": "Laboratorio B-204",
+        "estado": "Operativo",
+        "qr_path": "storage/qr/ACT-LAP-001.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976a9"
+        },
+        "codigo": "ACT-LAP-002",
+        "nombre": "Laptop HP ProBook 450 G9",
+        "categoria": "Laptop",
+        "marca": "HP",
+        "modelo": "ProBook 450 G9",
+        "numero_serie": "HP-450-8812",
+        "ubicacion": "Sala de Docentes A-102",
+        "estado": "Operativo",
+        "qr_path": "storage/qr/ACT-LAP-002.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976aa"
+        },
+        "codigo": "ACT-LAP-003",
+        "nombre": "Laptop Lenovo ThinkPad E14",
+        "categoria": "Laptop",
+        "marca": "Lenovo",
+        "modelo": "ThinkPad E14 Gen 4",
+        "numero_serie": "LN-E14-7723",
+        "ubicacion": "Secretaría Académica",
+        "estado": "En Mantenimiento",
+        "qr_path": "storage/qr/ACT-LAP-003.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976ab"
+        },
+        "codigo": "ACT-IMP-001",
+        "nombre": "Impresora Epson EcoTank L6270",
+        "categoria": "Impresora",
+        "marca": "Epson",
+        "modelo": "EcoTank L6270",
+        "numero_serie": "EP-6270-4410",
+        "ubicacion": "Secretaría Académica",
+        "estado": "Operativo",
+        "qr_path": "storage/qr/ACT-IMP-001.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976ac"
+        },
+        "codigo": "ACT-IMP-002",
+        "nombre": "Impresora HP LaserJet Pro M404dn",
+        "categoria": "Impresora",
+        "marca": "HP",
+        "modelo": "LaserJet Pro M404dn",
+        "numero_serie": "HP-M404-3319",
+        "ubicacion": "Dirección de Carrera",
+        "estado": "Operativo",
+        "qr_path": "storage/qr/ACT-IMP-002.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976ad"
+        },
+        "codigo": "ACT-PRO-001",
+        "nombre": "Proyector Epson PowerLite X49",
+        "categoria": "Proyector",
+        "marca": "Epson",
+        "modelo": "PowerLite X49",
+        "numero_serie": "EP-X49-5501",
+        "ubicacion": "Aula Magna C-301",
+        "estado": "Operativo",
+        "qr_path": "storage/qr/ACT-PRO-001.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976ae"
+        },
+        "codigo": "ACT-PRO-002",
+        "nombre": "Proyector BenQ MH560",
+        "categoria": "Proyector",
+        "marca": "BenQ",
+        "modelo": "MH560",
+        "numero_serie": "BQ-560-2214",
+        "ubicacion": "Aula B-105",
+        "estado": "En Mantenimiento",
+        "qr_path": "storage/qr/ACT-PRO-002.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976af"
+        },
+        "codigo": "ACT-SWT-001",
+        "nombre": "Switch Cisco Catalyst 2960-X",
+        "categoria": "Switch",
+        "marca": "Cisco",
+        "modelo": "Catalyst 2960-X 24P",
+        "numero_serie": "CS-2960-1102",
+        "ubicacion": "Rack Principal Bloque B",
+        "estado": "Operativo",
+        "qr_path": "storage/qr/ACT-SWT-001.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976b0"
+        },
+        "codigo": "ACT-SWT-002",
+        "nombre": "Switch Aruba Instant On 1930",
+        "categoria": "Switch",
+        "marca": "HPE Aruba",
+        "modelo": "1930 48G",
+        "numero_serie": "AR-1930-6640",
+        "ubicacion": "Rack Bloque A Piso 2",
+        "estado": "Operativo",
+        "qr_path": "storage/qr/ACT-SWT-002.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976b1"
+        },
+        "codigo": "ACT-OTR-001",
+        "nombre": "UPS APC Smart-UPS 1500VA",
+        "categoria": "Otro",
+        "marca": "APC",
+        "modelo": "SMT1500IC",
+        "numero_serie": "AP-1500-9012",
+        "ubicacion": "Centro de Datos",
+        "estado": "Operativo",
+        "qr_path": "storage/qr/ACT-OTR-001.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976b2"
+        },
+        "codigo": "ACT-OTR-002",
+        "nombre": "Access Point Ubiquiti UniFi U6",
+        "categoria": "Otro",
+        "marca": "Ubiquiti",
+        "modelo": "U6-Pro",
+        "numero_serie": "UB-U6P-3498",
+        "ubicacion": "Biblioteca Central",
+        "estado": "Operativo",
+        "qr_path": "storage/qr/ACT-OTR-002.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6b22ae64fd79bf0f290976b3"
+        },
+        "codigo": "ACT-LAP-004",
+        "nombre": "Laptop Asus VivoBook 15",
+        "categoria": "Laptop",
+        "marca": "Asus",
+        "modelo": "X1502ZA",
+        "numero_serie": "AS-1502-7105",
+        "ubicacion": "Laboratorio Redes B-208",
+        "estado": "Operativo",
+        "qr_path": "storage/qr/ACT-LAP-004.png",
+        "fecha_registro": {
+            "$date": "2026-12-16T15:29:40Z"
+        },
+        "actualizado_en": {
+            "$date": "2026-12-16T15:29:40Z"
+        }
+    }
+]
