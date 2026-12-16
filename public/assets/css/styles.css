@@ -1,0 +1,90 @@
+:root {
+  --espe-primary: #0b4f3f;
+  --espe-primary-dark: #07382d;
+  --espe-accent: #d4a017;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 14px;
+}
+
+.brand-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--espe-primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+.btn-espe {
+  background-color: var(--espe-primary);
+  border-color: var(--espe-primary);
+  color: #fff;
+}
+
+.btn-espe:hover, .btn-espe:focus {
+  background-color: var(--espe-primary-dark);
+  border-color: var(--espe-primary-dark);
+  color: #fff;
+}
+
+.sidebar {
+  width: 255px;
+  min-width: 255px;
+  background: linear-gradient(180deg, var(--espe-primary) 0%, #093d31 100%);
+  min-height: 100vh;
+  transition: transform 0.25s ease;
+}
+
+.sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.92rem;
+}
+
+.sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.sidebar .nav-link.active {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-weight: 600;
+}
+
+.sla-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.sla-verde { background-color: #198754; }
+.sla-amarillo { background-color: #ffc107; }
+.sla-rojo { background-color: #dc3545; }
+
+@media (max-width: 991.98px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1050;
+    transform: translateX(-100%);
+  }
+  .sidebar.show {
+    transform: translateX(0);
+  }
+}
