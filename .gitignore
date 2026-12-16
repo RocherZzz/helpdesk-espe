@@ -1,0 +1,11 @@
+/vendor/
+.env
+/storage/qr/*
+/storage/pdf/*
+/storage/sessions/*
+!/storage/qr/.gitkeep
+!/storage/pdf/.gitkeep
+!/storage/sessions/.gitkeep
+*.log
+.DS_Store
+Thumbs.db

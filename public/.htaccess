@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# Redirigir peticiones /api/* al controlador frontal de la API REST
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^api(/.*)?$ api/index.php [QSA,L]
